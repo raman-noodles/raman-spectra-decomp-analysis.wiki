@@ -6,6 +6,6 @@ If you came here without reading our awesome 'ReadMe.md' file ... well you shoul
 Speaking of detailed wikis... here's a list of them, their names are *hopefully* self explanatory 
 (if you read the 'ReadMe.md' or not 😜)
 
-* [Project Background and Motivation](https://github.com/raman-noodles/Raman-noodles/wiki/Project-Background-and-Motivation)
-* Use Cases
+* [Project Background and Motivation](https://github.com/raman-noodles/raman-spectra-decomp-analysis/wiki/Project-Background-and-Motivation)
+* Use Cases 
 * [Full walk through example of program suite using experimental Raman spectroscopy data](https://github.com/raman-noodles/Raman-noodles/wiki/Full-Example-of-Raman-Noodle-Suite) 
