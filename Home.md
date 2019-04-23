@@ -7,5 +7,6 @@ Speaking of detailed wikis... here's a list of them, their names are *hopefully*
 (if you read the 'ReadMe.md' or not 😜)
 
 * [Project Background and Motivation](https://github.com/raman-noodles/raman-spectra-decomp-analysis/wiki/Project-Background-and-Motivation)
-* Use Cases 
-* [Full walk through example of program suite using experimental Raman spectroscopy data](https://github.com/raman-noodles/Raman-noodles/wiki/Full-Example-of-Raman-Noodle-Suite) 
+* [Use Cases](https://github.com/raman-noodles/raman-spectra-decomp-analysis/wiki/Use-Cases) 
+* [Tech Reviews](https://github.com/raman-noodles/raman-spectra-decomp-analysis/wiki/Tech-Reviews) 
+* [Substance Decomposition - Calculation and Code](https://github.com/raman-noodles/raman-spectra-decomp-analysis/wiki/Substance-Decomposition)
