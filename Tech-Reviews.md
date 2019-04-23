@@ -3,6 +3,9 @@ This Wiki contains information from all Tech Reviews done over the course of thi
 # Chemical Kinetics
 This package is helpful for chemistry related problems written in Python, including kinetics, thermodynamics, etc. These initial functions are suitable for balancing reaction and plotting interactive kinetic models. The associated optional dependent packages included with chempy are useful with solving initial value problems, ode's, and keeping track of thermodynamic constants. We will apply an Arrhenius model supplied by the decomposition rates found by Raman peak information; for more information see the wiki for Substance Decomposition.
 
+### [Link to the chempy github package](https://github.com/bjodah/chempy)
+Dahlgren, (2018). ChemPy: A package useful for chemistry written in Python. Journal of Open Source Software, 3(24), 565, https://doi.org/10.21105/joss.00565
+
 ### [Link to the chemical_kinetics_dev Juypter Notebook](https://github.com/raman-noodles/raman-spectra-decomp-analysis/blob/master/chemical_kinetics_dev.ipynb)
 
 # Data Management
