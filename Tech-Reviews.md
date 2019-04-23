@@ -1,7 +1,8 @@
 This Wiki contains information from all Tech Reviews done over the course of this project in order to give a user insight into the logic defining decisions made regarding technology packages applied to our code base.
 
 # Chemical Kinetics
-**[Brandon fill in here]**
+As seen in the example notebook, 
+`https://github.com/raman-noodles/raman-spectra-decomp-analysis/blob/master/chemical_kinetics_dev.ipynb`, our code relies on the chempy software package from github. This package is helpful for chemistry related problems written in Python, including kinetics, thermodynamics, etc. These initial functions are suitable for balancing reaction and plotting interactive kinetic models. The associated optional dependent packages included with chempy are useful with solving initial value problems and ode's.
 
 # Data Management
 **[Parker fill in here]**
