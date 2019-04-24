@@ -20,6 +20,12 @@ When writing code our goal is not only to enable read-ability and user friendlin
 
 ## UW Hyak Supercomputer
 The below information is specifically for 
+- [Python code and Hyak](https://wiki.cac.washington.edu/display/hyakusers/Hyak+python+programming)
+- [Juypter Notebooks and Hyak](https://wiki.cac.washington.edu/display/hyakusers/Hyak_IPython_Jupyter)
+- File transfer to Hyak:
+  - [From a Mac Machine](https://wiki.cac.washington.edu/display/hyakusers/Hyak+Mac+file+transfer)
+  - [From a Windows Machine](https://wiki.cac.washington.edu/display/hyakusers/Hyak+Windows+file+transfer)
+  - [From a Linux Machine](https://wiki.cac.washington.edu/display/hyakusers/Hyak+Linux+file+transfer)
 
 # Machine Learning
 **[Elizabeth fill in by 5/3/2019]**
