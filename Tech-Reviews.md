@@ -13,7 +13,9 @@ Dahlgren, (2018). ChemPy: A package useful for chemistry written in Python. Jour
 ### [Link to the chemical_kinetics_dev Juypter Notebook](https://github.com/raman-noodles/raman-spectra-decomp-analysis/blob/master/chemical_kinetics_dev.ipynb)
 
 # Data Management
-**[Parker fill in here]**
+The analysis of decomposing supercritical fluids via Raman spectroscopy requires the comparison of a large number of spectra collected across a range of process parameters. To minimize processing power during analysis, it is convenient to fit the spectra data a single time and store the fit results in an external file. [HDF5](https://en.wikipedia.org/wiki/Hierarchical_Data_Format) (hierarchical data format 5) allows the convenient storage of these fit results, while also allowing for easy access to the results in the future without the need to refit the data. The HDF5 file type contains levels of group and datasets that allow for a recognizable organization of data similar to directories and files. In python, the HDF5 file type is supported through the [h5py](https://www.h5py.org/) module.
+
+This module will be useful since it will allow all the spectral data for a set of experiments can be stored in one convenient file. This way, the resource intensive step of fitting the peaks in Raman spectra data does not need to be repeating each time a single peak's decomposition trend is observed. 
 
 # Supercomputer Capabilities
 When writing code our goal is not only to enable read-ability and user friendliness, but also *[elizabeth re-fill in here]*
