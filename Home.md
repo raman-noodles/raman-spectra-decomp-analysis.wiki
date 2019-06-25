@@ -9,4 +9,3 @@ Speaking of detailed wikis... here's a list of them, their names are *hopefully*
 * [Project Background and Motivation](https://github.com/raman-noodles/raman-spectra-decomp-analysis/wiki/Project-Background-and-Motivation)
 * [Use Cases](https://github.com/raman-noodles/raman-spectra-decomp-analysis/wiki/Use-Cases) 
 * [Tech Reviews](https://github.com/raman-noodles/raman-spectra-decomp-analysis/wiki/Tech-Reviews) 
-* [Substance Decomposition - Calculation and Code](https://github.com/raman-noodles/raman-spectra-decomp-analysis/wiki/Substance-Decomposition)
